@@ -1,5 +1,7 @@
 # Installing Discord-Unban
-To install Discord-Unban please make sure you've set up [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) on your server and have the bot properly connected. The same bot will be used by Discord-Unban. You do not need to enable chat forwarding or any other DiscordSRV feature. You can now simply install Discord-Unban on the same server and it will hook into DiscordSRV.
+To install Discord-Unban please make sure you've set up [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) on your server and have the bot properly connected. The same bot will be used by Discord-Unban. You do not need to enable chat forwarding or any other DiscordSRV feature. 
+
+To make Discord-Unban work. You'll need to put a list of channels in the config which specify where the commands will work. You should also specify a role which can use the commands. See the config for more details
 
 Please take a look at the config for an idea of what features are available.
 
