@@ -2,12 +2,12 @@ Discord-unban currently supports 2 ban systems:
 * [Vanilla](#vanilla)
 * [DKbans](#dkbans)
 # Vanilla
-When using vanilla Discord-Unban can only give limited information. This is how the ban info page looks:
+When using vanilla Discord-Unban can only give limited information. This is how the ban info page looks:  
 [[/images/Vanilla-Baninfo.png|baninfo for a vanilla ban system]]
 
 #DKbans
 When using DKbans, Discord-Unban will properly log unbans. It'll put "unbanned via discord" as the reason. It'll also log the person who unbanned using the DiscordSRV link data.
-Discord-Unban can also display more info with the ban info.
+Discord-Unban can also display more info with the ban info.  
 [[/images/DKbans-Baninfo.png|baninfo for the DKbans ban system]]
-With DKbans, you can also put a number after your baninfo command (eg: `!baninfo @TheEpicBlock_TEB 2`) to get a page of history for a person.
+With DKbans, you can also put a number after your baninfo command (eg: `!baninfo @TheEpicBlock_TEB 2`) to get a page of history for a person.  
 [[/images/DKbans-HistoryEntry.png|baninfo for the DKbans ban system]]
