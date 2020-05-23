@@ -1,0 +1,47 @@
+# Discord-Unban's config
+See the default config [here](https://github.com/TheEpicBlock/Discord-Unban/blob/master/src/main/resources/config.yml)
+* [Enabled channels](#enabled-channels)
+* [Role](#role)
+* [Unban and info command](#unban-and-info-command)
+* [Show info after unban](#show-info-after-unban)
+* [Require confirmation](#require-confirmation)
+* [Date Format](#date-format)
+* [Debug](#debug)
+## Enabled channels
+These are the channels where discord-unban listens for messages. Any messages in other channels will be ignored.
+```yml
+EnabledChannels:
+    - '693207926692642826'
+    - '707248041928949891'
+```
+## Role
+This is the id of the role which can use these commands. Any player who doesn't have this role can't use any of the commands.
+```yml
+Role: "707310286251622492"
+```
+## Unban and info command
+These are the commands used to interact with the bot. Commands with spaces are supported.
+```yml
+UnbanCommand: "!unban"
+InfoCommand: "!baninfo"
+```
+## Show info after unban
+When this is enabled the bot will post a users ban info after someone tries to unban him. Useful in combination with `RequireConfirmation`. As you can then see the info before deciding to unban someone.
+```yml
+ShowInfoAfterUnban: false
+```
+## Require confirmation
+This will require you to react to the message to confirm you want to unban someone. Useful in combination with `ShowInfoAfterUnban`
+```yml
+RequireConfirmation: false
+```
+## Date Format
+This is the format used for dates. [See](https://docs.oracle.com/javase/10/docs/api/java/text/SimpleDateFormat.html)
+```yml
+DateFormat: "HH:mm dd-MM-yyyy"
+```
+## Debug
+Spams the console with logs. Most of them aren't even useful.
+```yml
+Debug: false
+```
