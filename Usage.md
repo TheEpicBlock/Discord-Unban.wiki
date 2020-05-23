@@ -3,7 +3,7 @@ To install Discord-Unban please make sure you've set up [DiscordSRV](https://www
 
 To make Discord-Unban work. You'll need to put a list of channels in the config which specify where the commands will work. You should also specify a role which can use the commands. See the config for more details
 
-Please take a look at the config for an idea of what features are available.
+Please take a look at the [config](https://github.com/TheEpicBlock/Discord-Unban/wiki/Config) for an idea of what features are available.
 
 # Unbanning someone
 Use the command defined in the config (`!unban` by default) followed by a name to unban someone.  
