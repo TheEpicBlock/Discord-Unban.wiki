@@ -1,1 +1,1 @@
-Welcome to the Discord-Unban wiki!
+Please look at the [usage](https://github.com/TheEpicBlock/Discord-Unban/wiki/Usage) page to see how to use this plugin. The [config](https://github.com/TheEpicBlock/Discord-Unban/wiki/Config) provides a nice overview of what features are available.
