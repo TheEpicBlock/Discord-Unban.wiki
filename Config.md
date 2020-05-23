@@ -31,7 +31,7 @@ When this is enabled the bot will post a users ban info after someone tries to u
 ShowInfoAfterUnban: false
 ```
 ## Require confirmation
-This will require you to react to the message to confirm you want to unban someone. Useful in combination with `ShowInfoAfterUnban`
+This will require you to react to the message to confirm you want to unban someone. Useful in combination with `ShowInfoAfterUnban`  
 This is how it will look if both `ShowInfoAfterUnban` and `RequireConfirmation` are enabled:  
 [[images/Config-confirm-and-info.png|example when ShowInfoAfterUnban and RequireConfirmation are enabled]]  
 ```yml
