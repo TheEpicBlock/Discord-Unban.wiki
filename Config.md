@@ -1,5 +1,6 @@
 # Discord-Unban's config
 See the default config [here](https://github.com/TheEpicBlock/Discord-Unban/blob/master/src/main/resources/config.yml)
+* [Lang.yml](#lang.yml)
 * [Enabled channels](#enabled-channels)
 * [Role](#role)
 * [Unban and info command](#unban-and-info-command)
@@ -7,6 +8,8 @@ See the default config [here](https://github.com/TheEpicBlock/Discord-Unban/blob
 * [Require confirmation](#require-confirmation)
 * [Date Format](#date-format)
 * [Debug](#debug)
+## Lang.yml
+lang.yml is a separate config which contains most strings discordSRV sends. It can be edited to support different languages. Look [here](https://github.com/TheEpicBlock/Discord-Unban/blob/master/src/main/resources/lang.yml) for the default lang.yml. Please note that when lang.yml is updated in a new release the file isn't automatically updated. You can delete it and let Discord-Unban auto generate it again or you can manually add the new field.
 ## Enabled channels
 These are the channels where discord-unban listens for messages. Any messages in other channels will be ignored.
 ```yml
