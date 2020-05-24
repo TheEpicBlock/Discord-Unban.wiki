@@ -15,6 +15,9 @@ Account info is taken from DiscordSRV, which is convenient if you already use it
 # Getting someone's info
 Use the command defined in the config (`!baninfo` by default) followed by a name to see info on someone. Based on the ban system used, you can add some arguments after the name to see more info. The name is parsed in the same way as the unban command
 
+# Reload the config and lang.yml
+The config and lang.yml will be reloaded when DiscordSRV reloads. (using `/discord reload`)
+
 ## The person couldn't be found
 If you're mentioning someone, please make sure that that person actually has his account linked.
 If you're just using a mc name, please make sure it's spelled correctly. Also check if your using a ban system that you're using is supported. 
