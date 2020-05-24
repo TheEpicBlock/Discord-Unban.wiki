@@ -1,6 +1,6 @@
 # Discord-Unban's config
 See the default config [here](https://github.com/TheEpicBlock/Discord-Unban/blob/master/src/main/resources/config.yml)
-* [Lang.yml](#lang.yml)
+* [Lang.yml](#langyml)
 * [Enabled channels](#enabled-channels)
 * [Role](#role)
 * [Unban and info command](#unban-and-info-command)
