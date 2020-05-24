@@ -12,4 +12,4 @@ Discord-Unban can also display more info with the ban info:
 With DKbans, you can also put a number after your baninfo command (eg: `!baninfo @TheEpicBlock_TEB 2`) to get a page of history for a person:  
 [[/images/DKbans-HistoryEntry.png|baninfo for the DKbans ban system]]  
 # LiteBans
-This is very experimental. And I haven't been able test it due to it being closed source. Unbanning should work fine. But there might be some issues with the baninfo
+This is very experimental. And I haven't been able test it due to it being closed source. Unbanning should work fine. But there might be some issues with the baninfo.
