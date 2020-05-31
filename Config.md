@@ -29,7 +29,7 @@ UnbanCommand: "!unban"
 InfoCommand: "!baninfo"
 ```
 ## Show info after unban
-When this is enabled the bot will post a users ban info after someone tries to unban him. Useful in combination with `RequireConfirmation`. As you can then see the info before deciding to unban someone.
+When this is enabled the bot will post a users ban info after someone tries to unban him. Useful in combination with `RequireConfirmation`. As you can then see the info before deciding to unban someone. (When used with `RequireConfirmation` the baninfo will be hidden once the unban is confirmed. Keeping the chat clean)
 ```yml
 ShowInfoAfterUnban: false
 ```
@@ -45,6 +45,10 @@ This is the format used for dates. [See](https://docs.oracle.com/javase/10/docs/
 ```yml
 DateFormat: "HH:mm dd-MM-yyyy"
 ```
+## Show head in info
+If this is enabled. The minecraft head will be displayed alongside the ban info.  
+[[Config-DisplayHead.png]]
+If you want to change how the head is shown, edit `Experiment_EmbedAvatarUrl` in discordSRV's `config.yml`. Look [here]http://minotar.net/ for examples of values you can put here. For example 'https://minotar.net/cube/{uuid-nodashes}/{size}' will make the avatar 3d.
 ## Debug
 Spams the console with logs. Most of them aren't even useful.
 ```yml
