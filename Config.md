@@ -49,7 +49,7 @@ DateFormat: "HH:mm dd-MM-yyyy"
 ## Show head in info
 If this is enabled. The minecraft head will be displayed alongside the ban info.  
 [[images/Config-DisplayHead.png|example when showing the head with the ban info command]]  
-If you want to change how the head is shown, edit `Experiment_EmbedAvatarUrl` in discordSRV's `config.yml`. Look [here](http://minotar.net/) for examples of values you can put here. For example `https://minotar.net/cube/{uuid-nodashes}/{size}` will make the head 3d.
+If you want to change how the head is shown, edit `Experiment_EmbedAvatarUrl` in discordSRV's `config.yml`. Look [here](http://minotar.net/) for examples of values you can put here. For example `https://minotar.net/cube/{uuid-nodashes}/{size}` will make the head 3d. I personally really like how bust looks.
 ```yml
 HeadInInfo: true
 ```
