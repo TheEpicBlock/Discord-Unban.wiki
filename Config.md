@@ -18,6 +18,11 @@ EnabledChannels:
     - '693207926692642826'
     - '707248041928949891'
 ```
+You can also match all channels
+```yml
+EnabledChannels:
+    - '*'
+```
 ## Role
 This is the id of the role which can use these commands. Any player who doesn't have this role can't use any of the commands.
 ```yml
