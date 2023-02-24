@@ -20,4 +20,4 @@ The config and lang.yml will be reloaded when DiscordSRV reloads. (using `/disco
 
 ## The person couldn't be found
 If you're mentioning someone, please make sure that that person actually has his account linked.
-If you're just using a mc name, please make sure it's spelled correctly. Also check if your using a ban system that you're using is supported. 
+If you're just using a mc name, please make sure it's spelled correctly. Also check if your using a ban system that is supported. 
